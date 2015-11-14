@@ -1,13 +1,12 @@
 # Galacticraft-PE
 
-Galacticraft PE is a port of the popular Minecraft PC mod Galacticraft for Minecraft: Pocket Edition. The current source is quite unstable and experimental, but will be updated regularly to fix these issues.  Also, although all features from the PC version are planned to be added, very few are added so far.  The current features being added as of yet are:
+Galacticraft PE is a port of the popular Minecraft PC mod Galacticraft for Minecraft: Pocket Edition. The current source is quite unstable and experimental, but will be updated as time goes on. Also, although many features from the PC version are planned to be added, very few have been added thus far. The current features added as of yet are:
 
 + Custom Ore Generation
 
-The current bugs noticed are:
+The current acknowledged bugs are:
 
-+ Compilation Errors
-+ Crashing
++ Crashing with Ore population
 
-Feel free to contribute via pull requests, just be sure to submit only useful requests.  
+Feel free to contribute via pull requests, just be sure to submit only useful commits.  
 Thanks for viewing!
