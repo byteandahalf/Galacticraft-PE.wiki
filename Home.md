@@ -4,6 +4,7 @@ Galacticraft PE is a port of the popular Minecraft PC mod Galacticraft for Minec
 + Custom Ore Generation
 + Custom Oil Bucket
 + Custom Oil Liquid
++ Tier 1 Rocket
 
 The current acknowledged bugs are:
 + Crashing with Ore population
